@@ -1,0 +1,153 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --bg: #f6f8fb;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --text: #0f172a;
+    --muted: #475569;
+    --border: #e2e8f0;
+    --primary: #0b57d0;
+    --primary-2: #1d4ed8;
+    --shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+
+.stApp {
+    background: radial-gradient(circle at 10% -10%, #dbeafe 0, transparent 35%), var(--bg);
+    color: var(--text);
+    font-family: 'Manrope', 'Segoe UI', sans-serif;
+}
+
+section[data-testid="stSidebar"] {
+    background: var(--surface);
+    border-right: 1px solid var(--border);
+}
+
+section[data-testid="stSidebar"] * {
+    color: var(--text) !important;
+    font-family: 'Manrope', 'Segoe UI', sans-serif !important;
+}
+
+.hero-card {
+    position: relative;
+    background: linear-gradient(135deg, #ffffff 0%, #f8fbff 100%);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 1.75rem 2rem;
+    margin-bottom: 1.25rem;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+}
+
+.hero-glow {
+    position: absolute;
+    width: 260px;
+    height: 260px;
+    top: -130px;
+    right: -90px;
+    border-radius: 999px;
+    background: radial-gradient(circle, rgba(37, 99, 235, 0.22), transparent 72%);
+}
+
+.hero-kicker {
+    color: var(--primary);
+    font-weight: 700;
+    font-size: 0.85rem;
+    letter-spacing: 0.03em;
+    margin-bottom: 0.45rem;
+}
+
+.hero-card h1 {
+    margin: 0;
+    color: var(--text);
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+.hero-card p {
+    margin: 0.55rem 0 0;
+    color: var(--muted);
+    font-size: 0.98rem;
+}
+
+.stTabs [data-baseweb="tab-list"] {
+    border-bottom: 1px solid var(--border);
+    gap: 0.35rem;
+}
+
+.stTabs [data-baseweb="tab"] {
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 10px 10px 0 0;
+    color: var(--muted) !important;
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 0.65rem 1rem;
+}
+
+.stTabs [aria-selected="true"] {
+    color: var(--primary) !important;
+    border: 1px solid var(--border) !important;
+    border-bottom-color: #ffffff !important;
+    background: #ffffff !important;
+}
+
+[data-testid="stMetric"] {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 0.8rem 1rem;
+    box-shadow: 0 3px 10px rgba(15, 23, 42, 0.05);
+}
+
+[data-testid="stMetricLabel"] {
+    color: var(--muted) !important;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+[data-testid="stMetricValue"] {
+    color: var(--text) !important;
+    font-size: 1.45rem !important;
+    font-weight: 800;
+}
+
+[data-testid="stDataFrame"] {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.stSelectbox > div > div,
+.stMultiSelect > div > div {
+    background: #ffffff !important;
+    border-color: var(--border) !important;
+}
+
+.stButton > button {
+    background: linear-gradient(135deg, var(--primary), var(--primary-2));
+    color: #ffffff;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    font-weight: 700;
+    padding: 0.45rem 1.2rem;
+}
+
+.stButton > button:hover {
+    filter: brightness(0.96);
+}
+
+.stProgress > div > div > div > div {
+    background: linear-gradient(90deg, #60a5fa, #2563eb) !important;
+}
+
+hr {
+    border-color: var(--border) !important;
+}
+
+.app-footer {
+    text-align: center;
+    color: #64748b;
+    font-size: 0.82rem;
+    padding: 0.45rem;
+}
